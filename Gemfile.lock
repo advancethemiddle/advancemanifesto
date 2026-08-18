@@ -79,8 +79,8 @@ GEM
     benchmark (0.4.0)
     bigdecimal (3.1.8)
     bindex (0.8.1)
-    bootsnap (1.18.4)
-      msgpack (~> 1.2)
+    bootsnap (1.25.0)
+      msgpack (~> 1.5)
     brakeman (6.2.2)
       racc
     builder (3.3.0)
@@ -137,7 +137,7 @@ GEM
     matrix (0.4.2)
     mini_mime (1.1.5)
     minitest (5.25.4)
-    msgpack (1.7.3)
+    msgpack (1.8.4)
     net-imap (0.5.2)
       date
       net-protocol
